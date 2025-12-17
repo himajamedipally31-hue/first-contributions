@@ -1,1 +1,1 @@
-- [Git-standards](https://github.com/gitstandards)
+* [Git-standard](https://github.com/gitstandards) Himaja
